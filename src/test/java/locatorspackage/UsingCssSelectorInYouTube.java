@@ -3,6 +3,7 @@ package locatorspackage;
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.edge.EdgeDriver;
 
 public class UsingCssSelectorInYouTube
 {
@@ -10,7 +11,7 @@ public class UsingCssSelectorInYouTube
 
         try
         {
-            WebDriver driver = new ChromeDriver();
+            WebDriver driver = new EdgeDriver();
 
             driver.manage().window().maximize();
 
@@ -30,6 +31,8 @@ public class UsingCssSelectorInYouTube
 
             driver.findElement(By.cssSelector("a[title='The Wild Theme']"))
                     .click();
+
+            driver.manage().window().fullscreen();
         }
         catch (Exception e)
         {
