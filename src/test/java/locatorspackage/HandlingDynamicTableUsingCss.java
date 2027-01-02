@@ -7,7 +7,7 @@ import org.openqa.selenium.chrome.ChromeDriver;
 
 import java.util.List;
 
-public class HandlingDynaicTableUsingCss
+public class HandlingDynamicTableUsingCss
 {
     public static void main(String[] args) {
 
